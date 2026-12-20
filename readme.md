@@ -23,6 +23,7 @@ All you need is a browser. Just click and play these games without any distracti
 - [FTL: Faster Than Light (Demo)](https://www.humblebundle.com/play/asmjs/ftl_asm_demo/demo) - `Roguelite` `Real-Time` - Adventure in a galaxy filled with glory and bitter defeat.
 - [Geometry Dash JP](https://geometrydashjp.com/) - `Rhythm` `Platformer` `Arcade` - Unofficial browser Geometry Dash-style rhythm game.
 - [Glimmer Haul](https://glimmer.dayplaygames.com/) - `Arcade` `Casual` `Daily` - Bank sparks through hoops in 75-second runs.
+- [GOLFBOT](https://golfbot.finnstergram.com/?from=site-typek) - `Puzzle` `Sports` `Daily` - Mini golf where the gates only move when you putt. Three new holes a day.
 - [Gravity](https://gravity.hertzmc.com/) - `Arcade` `Casual` `Space` - Eat smaller space rocks to grow from pebble to black hole.
 - [Gravity Golf](https://artigram.cafeboon.com/p/dh7qraw) - `Puzzle` `Physics` `Casual` - Slingshot a probe past twelve solar systems.
 - [Hangman](https://cv.cm/en/hangman/) - `Word` `Puzzle` `Casual` - Guess the word in English, Spanish or Indonesian, or set one for a friend.
@@ -44,6 +45,7 @@ All you need is a browser. Just click and play these games without any distracti
 - [SnakeRank](https://snakerank.app/) - `Arcade` `Casual` - Classic Snake; every run backs an indie app you pick.
 - [Tectonic](https://www.scalargame.com/tectonic) - `Puzzle` `Geography` `Daily` - Place each country beside its neighbours to build a 3D globe.
 - [Thornreach](https://goblinarcade.com/play/thornreach) - `Strategy` `Real-Time` `Medieval` - Rise from landless knight to ruler: recruit, battle and siege.
+- [TONBOT](https://tonbot.finnstergram.com/?from=site-typek) - `Trivia` `Maths` `Daily` - Name answers whose values add up to exactly 100.
 - [Whenabouts](https://www.scalargame.com/whenabouts) - `Trivia` `History` `Daily` - Place five historical events on the year you think each happened.
 - [Wikle](https://www.wikle.io/) - `Trivia` `Daily` - Race between Wikipedia articles using only the links inside each one.
 - [WordleLike](https://wordlelike.com/) - `Puzzle` `Word` `Casual` - Daily games: Wordle, Word Hurdle, Mini Crossword, Word Search, Anagram.
